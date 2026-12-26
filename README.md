@@ -110,3 +110,19 @@ python build/verify_cursors.py
 - **参考设定图集出处（Grok 娘 · xAI 横版完整设定图）**：[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets)（设定图补全部分采用 **CC BY-NC-SA 4.0** 协议）
 
 本仓库所有成品指针、脚本、网页试玩页、预览图与文档同样遵循 **[CC BY-NC-SA 4.0（署名 - 非商业性使用 - 相同方式共享 4.0 国际）](./LICENSE)** 协议：禁止商业用途；转载或二次修改须保留署名并以相同协议共享。如原作者或权利方认为有不妥之处，请提 [Issue](https://github.com/xxwl12122/grok-xai-cursors/issues) 立即删除。
+
+<!-- AI-CHAN-COLLECTION-START -->
+---
+
+## 🌟 AI 娘指针全家桶导航
+
+> 全系列均适配 **Windows 11 / 10 全 17 状态**、**双配色 × 三尺寸（108 个已校验 4K `.cur`/`.ani`）**、**GitHub Pages 在线试玩**与 **CC BY-NC-SA 4.0** 协议。
+
+| 角色与主题 | 双配色方案 | 仓库地址 | 在线试玩 | 下载 Release |
+| :--- | :--- | :---: | :---: | :---: |
+| 🐱 Gemini 娘 · 四角星猫耳 | 深蓝星穹 / 粉白樱星 | [GitHub](https://github.com/xxwl12122/gemini-neko-cursors) | [在线试玩](https://xxwl12122.github.io/gemini-neko-cursors/) | [下载 ZIP](https://github.com/xxwl12122/gemini-neko-cursors/releases/latest) |
+| 🐳 DeepSeek 娘 · 鲸鱼女仆 | 深海鲸蓝 / 浪花白蓝 | [GitHub](https://github.com/xxwl12122/deepseek-whale-cursors) | [在线试玩](https://xxwl12122.github.io/deepseek-whale-cursors/) | [下载 ZIP](https://github.com/xxwl12122/deepseek-whale-cursors/releases/latest) |
+| **🦇 Grok 娘 · 哥特吸血鬼** ⭐ 当前仓库 | 黑金哥特 / 绯红月影 | [GitHub](https://github.com/xxwl12122/grok-xai-cursors) | [在线试玩](https://xxwl12122.github.io/grok-xai-cursors/) | [下载 ZIP](https://github.com/xxwl12122/grok-xai-cursors/releases/latest) |
+| 🐉 GPT 娘 · 白龙娘 | 圣白龙晶 / 星雾紫晶 | [GitHub](https://github.com/xxwl12122/gpt-dragon-cursors) | [在线试玩](https://xxwl12122.github.io/gpt-dragon-cursors/) | [下载 ZIP](https://github.com/xxwl12122/gpt-dragon-cursors/releases/latest) |
+| 🌼 Claude 娘 · 橘发与菊花纹 | 暖橘金菊 / 奶杏书卷 | [GitHub](https://github.com/xxwl12122/claude-sunburst-cursors) | [在线试玩](https://xxwl12122.github.io/claude-sunburst-cursors/) | [下载 ZIP](https://github.com/xxwl12122/claude-sunburst-cursors/releases/latest) |
+<!-- AI-CHAN-COLLECTION-END -->

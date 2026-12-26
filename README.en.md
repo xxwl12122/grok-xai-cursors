@@ -71,3 +71,19 @@ This project is a **non-commercial derivative work**.
 - **Horizontal Reference Sheet ("Grok-chan · xAI")**: [lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) (**CC BY-NC-SA 4.0**)
 
 Licensed under **[CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike 4.0 International)](./LICENSE)**. Non-commercial use only; attribution and ShareAlike required. Rights holders may open an [Issue](https://github.com/xxwl12122/grok-xai-cursors/issues) for prompt removal.
+
+<!-- AI-CHAN-COLLECTION-START -->
+---
+
+## 🌟 AI-Chan Cursor Collection
+
+> Every pack in the series includes **all 17 Windows 11/10 cursor states**, **2 themes × 3 sizes (108 verified 4K `.cur`/`.ani` files)**, a **Live Playground**, and **CC BY-NC-SA 4.0** licensing.
+
+| Character & Motif | Dual Themes | Repository | Live Playground | Download |
+| :--- | :--- | :---: | :---: | :---: |
+| 🐱 Gemini-chan · Starlight Catgirl | Starlight Navy / Sakura Pink | [GitHub](https://github.com/xxwl12122/gemini-neko-cursors) | [Try Online](https://xxwl12122.github.io/gemini-neko-cursors/) | [Latest ZIP](https://github.com/xxwl12122/gemini-neko-cursors/releases/latest) |
+| 🐳 DeepSeek-chan · Whale Maid | Deep Ocean / Seafoam Pearl | [GitHub](https://github.com/xxwl12122/deepseek-whale-cursors) | [Try Online](https://xxwl12122.github.io/deepseek-whale-cursors/) | [Latest ZIP](https://github.com/xxwl12122/deepseek-whale-cursors/releases/latest) |
+| **🦇 Grok-chan · Gothic Vampire** ⭐ Current Repo | Gothic Gold / Crimson Moon | [GitHub](https://github.com/xxwl12122/grok-xai-cursors) | [Try Online](https://xxwl12122.github.io/grok-xai-cursors/) | [Latest ZIP](https://github.com/xxwl12122/grok-xai-cursors/releases/latest) |
+| 🐉 GPT-chan · White Dragon | Sacred Pearl / Royal Amethyst | [GitHub](https://github.com/xxwl12122/gpt-dragon-cursors) | [Try Online](https://xxwl12122.github.io/gpt-dragon-cursors/) | [Latest ZIP](https://github.com/xxwl12122/gpt-dragon-cursors/releases/latest) |
+| 🌼 Claude-chan · Amber Chrysanthemum | Amber / Cream Parchment | [GitHub](https://github.com/xxwl12122/claude-sunburst-cursors) | [Try Online](https://xxwl12122.github.io/claude-sunburst-cursors/) | [Latest ZIP](https://github.com/xxwl12122/claude-sunburst-cursors/releases/latest) |
+<!-- AI-CHAN-COLLECTION-END -->
