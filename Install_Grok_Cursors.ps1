@@ -15,7 +15,7 @@ $ErrorActionPreference = "Stop"
 
 if (-not $Theme -and -not $Size -and -not $NoPrompt) {
     Write-Host ""
-    Write-Host "=== Grok xAI Cursors v1.0.0 安装向导 ===" -ForegroundColor Magenta
+    Write-Host "=== Grok xAI Cursors v1.2.1 安装向导 ===" -ForegroundColor Magenta
 
     Write-Host "第一步：请选择配色主题：" -ForegroundColor Yellow
     Write-Host "  [1] 黑金哥特 Gothic（曜石黑紫 + 古金 + 绯红丝绒，推荐）"
